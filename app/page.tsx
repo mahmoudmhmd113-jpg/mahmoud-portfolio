@@ -1,0 +1,103 @@
+export default function Home() {
+  return (
+    <main className="relative w-full overflow-x-hidden bg-slate-950 text-white">
+      <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
+        <div className="absolute -left-24 top-16 h-56 w-56 rounded-full bg-blue-500/20 blur-3xl sm:left-20 sm:h-72 sm:w-72" />
+        <div className="absolute -right-24 bottom-16 h-56 w-56 rounded-full bg-cyan-500/20 blur-3xl sm:right-20 sm:h-72 sm:w-72" />
+
+        <div className="relative z-10 w-full max-w-3xl px-5 py-16 text-center sm:px-6">
+          <span className="mb-6 inline-block rounded-full border border-slate-700 px-4 py-2 text-sm text-slate-300">
+            Available for freelance projects
+          </span>
+
+          <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
+            Hi, I&apos;m Mahmoud
+          </p>
+
+          <h1 className="mb-4 bg-gradient-to-r from-blue-400 via-cyan-300 to-purple-400 bg-clip-text text-4xl font-bold leading-tight text-transparent sm:text-5xl md:text-6xl">
+            Creative Video Editor & AI Content Creator
+          </h1>
+
+          <p className="mx-auto mb-8 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+            I create cinematic videos, motion graphics, and AI-powered content
+            that helps creators and brands stand out.
+          </p>
+
+          <div className="flex flex-col justify-center gap-4 sm:flex-row">
+            <button className="rounded-full bg-blue-600 px-7 py-3 font-medium text-white shadow-lg shadow-blue-600/25 transition hover:-translate-y-1 hover:bg-blue-500">
+              View My Work
+            </button>
+
+            <button className="rounded-full border border-slate-600 px-7 py-3 font-medium text-white transition hover:-translate-y-1 hover:border-cyan-400 hover:bg-slate-800">
+              Contact Me
+            </button>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-3">
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-blue-500/50">
+              <h3 className="text-2xl font-bold text-white">20+</h3>
+              <p className="mt-1 text-sm text-slate-400">
+                Projects Completed
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-cyan-500/50">
+              <h3 className="text-2xl font-bold text-white">New</h3>
+              <p className="mt-1 text-sm text-slate-400">
+                Learning & Building
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-5 backdrop-blur transition hover:-translate-y-1 hover:border-purple-500/50">
+              <h3 className="text-2xl font-bold text-white">AI</h3>
+              <p className="mt-1 text-sm text-slate-400">Powered Workflow</p>
+            </div>
+          </div>
+                </div>
+      </section>
+
+      <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+  <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
+    <div>
+      <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
+        About Me
+      </p>
+
+      <h2 className="mb-6 text-3xl font-bold text-white sm:text-4xl">
+        I turn ideas into clear, engaging visual stories.
+      </h2>
+
+      <p className="text-base leading-8 text-slate-300 sm:text-lg">
+        I am building my creative portfolio step by step, combining video
+        editing, motion graphics, and AI-assisted workflows to create content
+        that feels modern, clear, and memorable.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 gap-5">
+      <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:-translate-y-1 hover:border-blue-500/50">
+        <h3 className="mb-2 font-semibold text-white">Creative Editing</h3>
+        <p className="text-sm leading-6 text-slate-400">
+          Clean cuts, pacing, storytelling, and visual rhythm.
+        </p>
+      </div>
+
+      <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:-translate-y-1 hover:border-cyan-500/50">
+        <h3 className="mb-2 font-semibold text-white">AI Workflow</h3>
+        <p className="text-sm leading-6 text-slate-400">
+          Using AI tools to improve ideas, speed, and production quality.
+        </p>
+      </div>
+
+      <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:-translate-y-1 hover:border-purple-500/50">
+        <h3 className="mb-2 font-semibold text-white">Learning Mindset</h3>
+        <p className="text-sm leading-6 text-slate-400">
+          Building skills through real projects, practice, and iteration.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+    </main>
+  );
+}
