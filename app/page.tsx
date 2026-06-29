@@ -217,7 +217,7 @@ export default function Home() {
               <video
   controls
   preload="metadata"
-  className="h-48 w-full object-cover"
+  className="h-48 w-full bg-black object-cover"
 >
   <source src="/videos/cinematic-promo1.mp4" type="video/mp4" />
   Your browser does not support the video tag.
@@ -248,7 +248,7 @@ export default function Home() {
               <video
   controls
   preload="metadata"
-  className="h-48 w-full object-cover"
+ className="h-48 w-full bg-black object-cover"
 >
   <source src="/videos/motion-graphics-demo.mp4" type="video/mp4" />
   Your browser does not support the video tag.
@@ -281,7 +281,7 @@ export default function Home() {
               <video
   controls
   preload="metadata"
-  className="h-48 w-full object-cover"
+  className="h-48 w-full bg-black object-cover"
 >
   <source src="/videos/ai-content-demo.mp4" type="video/mp4" />
   Your browser does not support the video tag.
