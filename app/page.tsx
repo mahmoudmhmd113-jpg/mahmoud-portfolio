@@ -2,29 +2,29 @@ export default function Home() {
   return (
     <main className="relative w-full overflow-x-hidden bg-slate-950 text-white">
     <header className="fixed left-0 top-0 z-50 w-full border-b border-slate-800 bg-slate-950/80 backdrop-blur">
-  <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-    <a href="#" className="text-lg font-bold text-white">
-      Mahmoud
+  <nav className="mx-auto flex max-w-7xl flex-col gap-3 px-6 py-4 md:flex-row md:items-center md:justify-between">
+  <a href="#" className="text-center text-lg font-bold text-white md:text-left">
+    Mahmoud
+  </a>
+
+  <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-slate-300 md:justify-end">
+    <a href="#about" className="transition hover:text-cyan-300">
+      About
     </a>
 
-    <div className="hidden items-center gap-6 text-sm text-slate-300 md:flex">
-      <a href="#about" className="transition hover:text-cyan-300">
-        About
-      </a>
+    <a href="#services" className="transition hover:text-cyan-300">
+      Services
+    </a>
 
-      <a href="#services" className="transition hover:text-cyan-300">
-        Services
-      </a>
+    <a href="#projects" className="transition hover:text-cyan-300">
+      Projects
+    </a>
 
-      <a href="#projects" className="transition hover:text-cyan-300">
-        Projects
-      </a>
-
-      <a href="#contact" className="transition hover:text-cyan-300">
-        Contact
-      </a>
-    </div>
-  </nav>
+    <a href="#contact" className="transition hover:text-cyan-300">
+      Contact
+    </a>
+  </div>
+</nav>
 </header>
       <section className="relative flex min-h-screen items-center justify-center overflow-hidden pt-20">
         <div className="absolute -left-24 top-16 h-56 w-56 rounded-full bg-blue-500/20 blur-3xl sm:left-20 sm:h-72 sm:w-72" />
