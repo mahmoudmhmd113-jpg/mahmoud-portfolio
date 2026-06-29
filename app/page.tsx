@@ -24,13 +24,19 @@ export default function Home() {
           </p>
 
           <div className="flex flex-col justify-center gap-4 sm:flex-row">
-            <button className="rounded-full bg-blue-600 px-7 py-3 font-medium text-white shadow-lg shadow-blue-600/25 transition hover:-translate-y-1 hover:bg-blue-500">
-              View My Work
-            </button>
+            <a
+  href="#projects"
+  className="rounded-full bg-blue-600 px-7 py-3 font-medium text-white shadow-lg shadow-blue-600/25 transition hover:-translate-y-1 hover:bg-blue-500"
+>
+  View My Work
+</a>
 
-            <button className="rounded-full border border-slate-600 px-7 py-3 font-medium text-white transition hover:-translate-y-1 hover:border-cyan-400 hover:bg-slate-800">
-              Contact Me
-            </button>
+            <a
+  href="#contact"
+  className="rounded-full border border-slate-600 px-7 py-3 font-medium text-white transition hover:-translate-y-1 hover:border-cyan-400 hover:bg-slate-800"
+>
+  Contact Me
+</a>
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-3">
@@ -164,7 +170,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-          <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+          <section id="projects" className="border-t border-slate-800 px-5 py-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 max-w-3xl">
             <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
@@ -255,7 +261,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-          <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+          <section id="contact" className="border-t border-slate-800 px-5 py-24 sm:px-6">
         <div className="mx-auto max-w-5xl rounded-3xl border border-slate-800 bg-slate-900/50 p-8 text-center sm:p-12">
           <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
             Contact
@@ -297,9 +303,12 @@ export default function Home() {
             </div>
           </div>
 
-          <button className="rounded-full bg-cyan-500 px-8 py-3 font-medium text-slate-950 shadow-lg shadow-cyan-500/25 transition hover:-translate-y-1 hover:bg-cyan-400">
-            Start a Project
-          </button>
+          <a
+  href="mailto:mahmoudmhmd113@gmail.com"
+  className="inline-block rounded-full bg-cyan-500 px-8 py-3 font-medium text-slate-950 shadow-lg shadow-cyan-500/25 transition hover:-translate-y-1 hover:bg-cyan-400"
+>
+  Start a Project
+</a>
         </div>
       </section>
           <footer className="border-t border-slate-800 px-5 py-8 sm:px-6">
