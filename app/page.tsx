@@ -1,7 +1,32 @@
 export default function Home() {
   return (
     <main className="relative w-full overflow-x-hidden bg-slate-950 text-white">
-      <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
+    <header className="fixed left-0 top-0 z-50 w-full border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+  <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+    <a href="#" className="text-lg font-bold text-white">
+      Mahmoud
+    </a>
+
+    <div className="hidden items-center gap-6 text-sm text-slate-300 md:flex">
+      <a href="#about" className="transition hover:text-cyan-300">
+        About
+      </a>
+
+      <a href="#services" className="transition hover:text-cyan-300">
+        Services
+      </a>
+
+      <a href="#projects" className="transition hover:text-cyan-300">
+        Projects
+      </a>
+
+      <a href="#contact" className="transition hover:text-cyan-300">
+        Contact
+      </a>
+    </div>
+  </nav>
+</header>
+      <section className="relative flex min-h-screen items-center justify-center overflow-hidden pt-20">
         <div className="absolute -left-24 top-16 h-56 w-56 rounded-full bg-blue-500/20 blur-3xl sm:left-20 sm:h-72 sm:w-72" />
         <div className="absolute -right-24 bottom-16 h-56 w-56 rounded-full bg-cyan-500/20 blur-3xl sm:right-20 sm:h-72 sm:w-72" />
 
@@ -62,7 +87,7 @@ export default function Home() {
                 </div>
       </section>
 
-      <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+      <section id="about" className="border-t border-slate-800 px-5 py-24 sm:px-6">
   <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
     <div>
       <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
@@ -104,7 +129,7 @@ export default function Home() {
     </div>
   </div>
 </section>
-          <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+          <section id="services" className="border-t border-slate-800 px-5 py-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 max-w-3xl">
             <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
@@ -210,12 +235,11 @@ export default function Home() {
                 </p>
 
                <a
-href="/videos/cinematic-promo1.mp4"
-  target="_blank"
-  rel="noopener noreferrer"
+  href="/videos/cinematic-promo1.mp4"
+  download
   className="text-sm font-medium text-cyan-300 hover:text-cyan-200"
 >
- Download Video →
+  Download Video →
 </a>
               </div>
             </div>
@@ -245,11 +269,10 @@ href="/videos/cinematic-promo1.mp4"
 
                <a
   href="/videos/motion-graphics-demo.mp4"
-  target="_blank"
-  rel="noopener noreferrer"
+  download
   className="text-sm font-medium text-purple-300 hover:text-purple-200"
 >
- Download Motion Demo →
+  Download Motion Demo →
 </a>
               </div>
             </div>
