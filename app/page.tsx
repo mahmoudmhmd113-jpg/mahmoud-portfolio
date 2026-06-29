@@ -98,6 +98,72 @@ export default function Home() {
     </div>
   </div>
 </section>
+          <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 max-w-3xl">
+            <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
+              Services
+            </p>
+
+            <h2 className="mb-6 text-3xl font-bold text-white sm:text-4xl">
+              Creative services built for modern content.
+            </h2>
+
+            <p className="text-base leading-8 text-slate-300 sm:text-lg">
+              I help creators and brands produce clean, engaging, and visually
+              polished content using editing, motion design, and AI-assisted
+              creative workflows.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="rounded-3xl border border-slate-800 bg-slate-900/50 p-7 transition hover:-translate-y-1 hover:border-blue-500/50">
+              <p className="mb-4 text-3xl">🎬</p>
+              <h3 className="mb-3 text-xl font-semibold text-white">
+                Video Editing
+              </h3>
+              <p className="text-sm leading-7 text-slate-400">
+                Professional cuts, pacing, transitions, sound alignment, and
+                storytelling structure for social media, YouTube, and brand
+                videos.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-slate-800 bg-slate-900/50 p-7 transition hover:-translate-y-1 hover:border-cyan-500/50">
+              <p className="mb-4 text-3xl">✨</p>
+              <h3 className="mb-3 text-xl font-semibold text-white">
+                Motion Graphics
+              </h3>
+              <p className="text-sm leading-7 text-slate-400">
+                Animated titles, lower thirds, visual accents, and motion
+                elements that make videos feel more dynamic and premium.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-slate-800 bg-slate-900/50 p-7 transition hover:-translate-y-1 hover:border-purple-500/50">
+              <p className="mb-4 text-3xl">🤖</p>
+              <h3 className="mb-3 text-xl font-semibold text-white">
+                AI Content Creation
+              </h3>
+              <p className="text-sm leading-7 text-slate-400">
+                Using AI tools to improve ideas, scripts, visuals, prompts,
+                production planning, and creative direction.
+              </p>
+            </div>
+
+            <div className="rounded-3xl border border-slate-800 bg-slate-900/50 p-7 transition hover:-translate-y-1 hover:border-emerald-500/50">
+              <p className="mb-4 text-3xl">📺</p>
+              <h3 className="mb-3 text-xl font-semibold text-white">
+                YouTube Production
+              </h3>
+              <p className="text-sm leading-7 text-slate-400">
+                Structuring videos, improving hooks, organizing episodes, and
+                creating content that keeps viewers watching.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
