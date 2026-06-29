@@ -87,7 +87,7 @@ export default function Home() {
                 </div>
       </section>
 
-      <section id="about" className="border-t border-slate-800 px-5 py-24 sm:px-6">
+      <section id="about" className="scroll-mt-24 border-t border-slate-800 px-5 py-24 sm:px-6">
   <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
     <div>
       <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
@@ -129,7 +129,7 @@ export default function Home() {
     </div>
   </div>
 </section>
-          <section id="services" className="border-t border-slate-800 px-5 py-24 sm:px-6">
+         <section id="services" className="scroll-mt-24 border-t border-slate-800 px-5 py-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 max-w-3xl">
             <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
@@ -195,7 +195,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-          <section id="projects" className="border-t border-slate-800 px-5 py-24 sm:px-6">
+          <section id="projects" className="scroll-mt-24 border-t border-slate-800 px-5 py-24 sm:px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 max-w-3xl">
             <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
@@ -310,7 +310,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-          <section id="contact" className="border-t border-slate-800 px-5 py-24 sm:px-6">
+          <section id="contact" className="scroll-mt-24 border-t border-slate-800 px-5 py-24 sm:px-6">
         <div className="mx-auto max-w-5xl rounded-3xl border border-slate-800 bg-slate-900/50 p-8 text-center sm:p-12">
           <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
             Contact
