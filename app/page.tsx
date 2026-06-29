@@ -164,6 +164,97 @@ export default function Home() {
           </div>
         </div>
       </section>
+          <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 max-w-3xl">
+            <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
+              Selected Work
+            </p>
+
+            <h2 className="mb-6 text-3xl font-bold text-white sm:text-4xl">
+              Projects that show my creative direction.
+            </h2>
+
+            <p className="text-base leading-8 text-slate-300 sm:text-lg">
+              A selection of creative projects focused on storytelling, editing,
+              visual structure, and AI-powered production workflows.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div className="overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 transition hover:-translate-y-1 hover:border-blue-500/50">
+              <div className="flex h-48 items-center justify-center bg-gradient-to-br from-blue-600/30 to-cyan-500/10">
+                <span className="text-5xl">🎬</span>
+              </div>
+
+              <div className="p-6">
+                <p className="mb-2 text-sm text-cyan-300">Video Editing</p>
+
+                <h3 className="mb-3 text-xl font-semibold text-white">
+                  Cinematic Promo Edit
+                </h3>
+
+                <p className="mb-5 text-sm leading-7 text-slate-400">
+                  A polished promotional video concept focused on pacing,
+                  transitions, and clean visual storytelling.
+                </p>
+
+                <button className="text-sm font-medium text-cyan-300 hover:text-cyan-200">
+                  View Project →
+                </button>
+              </div>
+            </div>
+
+            <div className="overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 transition hover:-translate-y-1 hover:border-purple-500/50">
+              <div className="flex h-48 items-center justify-center bg-gradient-to-br from-purple-600/30 to-pink-500/10">
+                <span className="text-5xl">✨</span>
+              </div>
+
+              <div className="p-6">
+                <p className="mb-2 text-sm text-purple-300">
+                  Motion Graphics
+                </p>
+
+                <h3 className="mb-3 text-xl font-semibold text-white">
+                  Animated Title Package
+                </h3>
+
+                <p className="mb-5 text-sm leading-7 text-slate-400">
+                  A motion graphics package with animated titles, lower thirds,
+                  and modern visual accents.
+                </p>
+
+                <button className="text-sm font-medium text-purple-300 hover:text-purple-200">
+                  View Project →
+                </button>
+              </div>
+            </div>
+
+            <div className="overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 transition hover:-translate-y-1 hover:border-emerald-500/50">
+              <div className="flex h-48 items-center justify-center bg-gradient-to-br from-emerald-600/30 to-cyan-500/10">
+                <span className="text-5xl">🤖</span>
+              </div>
+
+              <div className="p-6">
+                <p className="mb-2 text-sm text-emerald-300">AI Workflow</p>
+
+                <h3 className="mb-3 text-xl font-semibold text-white">
+                  AI Content Production System
+                </h3>
+
+                <p className="mb-5 text-sm leading-7 text-slate-400">
+                  A structured AI-assisted workflow for generating ideas,
+                  scripts, visuals, and production plans.
+                </p>
+
+                <button className="text-sm font-medium text-emerald-300 hover:text-emerald-200">
+                  View Project →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
