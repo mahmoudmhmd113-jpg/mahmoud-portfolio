@@ -255,10 +255,14 @@ href="/videos/cinematic-promo1.mp4"
             </div>
 
             <div className="overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 transition hover:-translate-y-1 hover:border-emerald-500/50">
-              <div className="flex h-48 items-center justify-center bg-gradient-to-br from-emerald-600/30 to-cyan-500/10">
-                <span className="text-5xl">🤖</span>
-              </div>
-
+              <video
+  controls
+  preload="metadata"
+  className="h-48 w-full object-cover"
+>
+  <source src="/videos/ai-content-demo.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
               <div className="p-6">
                 <p className="mb-2 text-sm text-emerald-300">AI Workflow</p>
 
@@ -271,13 +275,12 @@ href="/videos/cinematic-promo1.mp4"
                   scripts, visuals, and production plans.
                 </p>
 
-                <a
-  href="https://example.com"
-  target="_blank"
-  rel="noopener noreferrer"
+<a
+  href="/videos/ai-content-demo.mp4"
+  download
   className="text-sm font-medium text-emerald-300 hover:text-emerald-200"
 >
-  View Project →
+  Download AI Demo →
 </a>
               </div>
             </div>
