@@ -330,17 +330,25 @@ export default function Home() {
             <div className="rounded-2xl border border-slate-800 bg-slate-950/50 p-5">
               <p className="mb-2 text-2xl">📧</p>
               <h3 className="mb-1 font-semibold text-white">Email</h3>
-              <p className="text-sm text-slate-400">
-                mahmoudmhmd113@gmail.com
-              </p>
+              <a
+  href="mailto:mahmoudmhmd113@gmail.com"
+  className="text-sm text-slate-400 transition hover:text-cyan-300"
+>
+  mahmoudmhmd113@gmail.com
+</a>
             </div>
 
             <div className="rounded-2xl border border-slate-800 bg-slate-950/50 p-5">
               <p className="mb-2 text-2xl">💬</p>
               <h3 className="mb-1 font-semibold text-white">WhatsApp</h3>
-              <p className="text-sm text-slate-400">
-                +20 1028406603
-              </p>
+              <a
+  href="https://wa.me/201028406603"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="text-sm text-slate-400 transition hover:text-cyan-300"
+>
+  +20 1028406603
+</a>
             </div>
 
             <div className="rounded-2xl border border-slate-800 bg-slate-950/50 p-5">
