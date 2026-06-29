@@ -255,6 +255,53 @@ export default function Home() {
           </div>
         </div>
       </section>
+          <section className="border-t border-slate-800 px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-5xl rounded-3xl border border-slate-800 bg-slate-900/50 p-8 text-center sm:p-12">
+          <p className="mb-3 text-sm uppercase tracking-[0.3em] text-cyan-300">
+            Contact
+          </p>
+
+          <h2 className="mb-6 text-3xl font-bold text-white sm:text-4xl">
+            Let&apos;s build something creative together.
+          </h2>
+
+          <p className="mx-auto mb-10 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
+            If you need video editing, motion graphics, YouTube production, or
+            AI-assisted creative content, I am ready to help you shape the idea
+            into a polished final result.
+          </p>
+
+          <div className="mb-10 grid grid-cols-1 gap-5 sm:grid-cols-3">
+            <div className="rounded-2xl border border-slate-800 bg-slate-950/50 p-5">
+              <p className="mb-2 text-2xl">📧</p>
+              <h3 className="mb-1 font-semibold text-white">Email</h3>
+              <p className="text-sm text-slate-400">
+                mahmoudmhmd113@gmail.com
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-800 bg-slate-950/50 p-5">
+              <p className="mb-2 text-2xl">💬</p>
+              <h3 className="mb-1 font-semibold text-white">WhatsApp</h3>
+              <p className="text-sm text-slate-400">
+                +20 1028406603
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-slate-800 bg-slate-950/50 p-5">
+              <p className="mb-2 text-2xl">📍</p>
+              <h3 className="mb-1 font-semibold text-white">Location</h3>
+              <p className="text-sm text-slate-400">
+                Egypt
+              </p>
+            </div>
+          </div>
+
+          <button className="rounded-full bg-cyan-500 px-8 py-3 font-medium text-slate-950 shadow-lg shadow-cyan-500/25 transition hover:-translate-y-1 hover:bg-cyan-400">
+            Start a Project
+          </button>
+        </div>
+      </section>
     </main>
   );
 }
