@@ -215,16 +215,20 @@ href="/videos/cinematic-promo1.mp4"
   rel="noopener noreferrer"
   className="text-sm font-medium text-cyan-300 hover:text-cyan-200"
 >
-  Watch Full Video →
+ Download Video →
 </a>
               </div>
             </div>
 
             <div className="overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 transition hover:-translate-y-1 hover:border-purple-500/50">
-              <div className="flex h-48 items-center justify-center bg-gradient-to-br from-purple-600/30 to-pink-500/10">
-                <span className="text-5xl">✨</span>
-              </div>
-
+              <video
+  controls
+  preload="metadata"
+  className="h-48 w-full object-cover"
+>
+  <source src="/videos/motion-graphics-demo.mp4" type="video/mp4" />
+  Your browser does not support the video tag.
+</video>
               <div className="p-6">
                 <p className="mb-2 text-sm text-purple-300">
                   Motion Graphics
@@ -240,12 +244,12 @@ href="/videos/cinematic-promo1.mp4"
                 </p>
 
                <a
-  href="https://example.com"
+  href="/videos/motion-graphics-demo.mp4"
   target="_blank"
   rel="noopener noreferrer"
   className="text-sm font-medium text-purple-300 hover:text-purple-200"
 >
-  View Project →
+ Download Motion Demo →
 </a>
               </div>
             </div>
